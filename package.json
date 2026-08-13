@@ -1,0 +1,22 @@
+{
+  "name": "echo-window-gate",
+  "version": "0.1.0",
+  "description": "Decide whether inbound speech is the agent's own audio returning through the room or a real barge in, without swallowing the interruption or transcribing the echo tail.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["audio", "echo", "barge-in", "voice-agent", "duplex", "vad"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/echo-window-gate.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
